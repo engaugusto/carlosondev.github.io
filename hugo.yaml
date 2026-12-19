@@ -19,7 +19,7 @@ segments:
   recent:
     includes:
       - kind: '{home,section,taxonomy,term}'
-      - path: '{/2026/**,/2027/**,/about,/archives}'
+      - path: '{/2026/**,/2027/**,/about,/archives,/newsletter}'
 
 languages:
   en:
@@ -38,31 +38,34 @@ languages:
       - name: About
         pageRef: /about
         weight: 1
+      - name: Newsletter
+        pageRef: /newsletter
+        weight: 2
       - name: Archives
         pageRef: /archives
-        weight: 2
+        weight: 3
       - name: Tags
         pageRef: /tags
-        weight: 3
+        weight: 4
       - name: Book a meeting
         url: https://calendar.app.google/Vd5hnDQdy3nfxEz87
-        weight: 4
-      - name: Search
         weight: 5
+      - name: Search
+        weight: 6
         params:
           type: search
       - name: RSS
-        weight: 6
+        weight: 7
         url: /en/index.xml
         params:
           icon: rss
       - name: GitHub
-        weight: 7
+        weight: 8
         url: https://github.com/engaugusto
         params:
           icon: github
       - name: Language
-        weight: 8
+        weight: 9
         params:
           type: language-switch
   es:
@@ -81,31 +84,34 @@ languages:
       - name: Sobre mí
         pageRef: /about
         weight: 1
+      - name: Newsletter
+        pageRef: /newsletter
+        weight: 2
       - name: Archivo
         pageRef: /archives
-        weight: 2
+        weight: 3
       - name: Etiquetas
         pageRef: /tags
-        weight: 3
+        weight: 4
       - name: Reservar reunión
         url: https://calendar.app.google/Vd5hnDQdy3nfxEz87
-        weight: 4
-      - name: Buscar
         weight: 5
+      - name: Buscar
+        weight: 6
         params:
           type: search
       - name: RSS
-        weight: 6
+        weight: 7
         url: /es/index.xml
         params:
           icon: rss
       - name: GitHub
-        weight: 7
+        weight: 8
         url: https://github.com/engaugusto
         params:
           icon: github
       - name: Idioma
-        weight: 8
+        weight: 9
         params:
           type: language-switch
   pt-br:
@@ -124,31 +130,34 @@ languages:
       - name: Sobre
         pageRef: /about
         weight: 1
+      - name: Newsletter
+        pageRef: /newsletter
+        weight: 2
       - name: Arquivo
         pageRef: /archives
-        weight: 2
+        weight: 3
       - name: Tags
         pageRef: /tags
-        weight: 3
+        weight: 4
       - name: Agendar reunião
         url: https://calendar.app.google/Vd5hnDQdy3nfxEz87
-        weight: 4
-      - name: Buscar
         weight: 5
+      - name: Buscar
+        weight: 6
         params:
           type: search
       - name: RSS
-        weight: 6
+        weight: 7
         url: /pt-br/index.xml
         params:
           icon: rss
       - name: GitHub
-        weight: 7
+        weight: 8
         url: https://github.com/engaugusto
         params:
           icon: github
       - name: Idioma
-        weight: 8
+        weight: 9
         params:
           type: language-switch
 
