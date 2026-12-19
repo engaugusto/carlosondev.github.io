@@ -15,8 +15,8 @@ title: "Carlos on Dev"
 <div class="cod-featured__track">
 <article class="cod-featured-card" data-featured-item>
 <time datetime="2026-12-19">Dec 19, 2026</time>
-<h3><a href="/en/2026/12/19/thermostat-off-3-hours-now-my-phone-warns-me/">My Thermostat Was Off for 3 Hours in a Michigan Winter. Now My Phone Warns Me</a></h3>
-<p>Someone bumped the thermostat, the heat was off from 7 PM to 10 PM and nobody got an alert. With AI, I built a self-hosted monitor with Uptime Kuma and ntfy in one evening.</p>
+<h3><a href="/en/2026/12/19/thermostat-off-3-hours-now-my-phone-warns-me/">The Heat Was Off for 3 Hours and Nobody Got an Alert. So I Built One with AI</a></h3>
+<p>Someone bumped our thermostat, the heat was off from 7 PM to 10 PM and nobody got an alert. So I asked AI to help me build one with Uptime Kuma and ntfy.</p>
 <span class="cod-post-tags cod-post-tags--card"><a class="cod-tag-link" href="/en/tags/diy/">#diy</a><a class="cod-tag-link" href="/en/tags/artificial-intelligence/">#artificial-intelligence</a><a class="cod-tag-link" href="/en/tags/automation/">#automation</a></span>
 </article>
 <article class="cod-featured-card" data-featured-item>
@@ -38,11 +38,11 @@ title: "Carlos on Dev"
 <span>1 article</span>
 </div>
 <div class="cod-index-month__posts">
-<article class="cod-index-row" title="Someone bumped the thermostat, the heat was off from 7 PM to 10 PM and nobody got an alert. With AI, I built a self-hosted monitor with Uptime Kuma and ntfy in one evening.">
+<article class="cod-index-row" title="Someone bumped our thermostat, the heat was off from 7 PM to 10 PM and nobody got an alert. So I asked AI to help me build one with Uptime Kuma and ntfy.">
 <time datetime="2026-12-19"><span class="cod-row-date">Dec 19</span><span class="cod-card-date">Dec 19, 2026</span></time>
 <div class="cod-index-row__body">
-<h3><a class="cod-index-row__link" href="/en/2026/12/19/thermostat-off-3-hours-now-my-phone-warns-me/">My Thermostat Was Off for 3 Hours in a Michigan Winter. Now My Phone Warns Me</a></h3>
-<p>Someone bumped the thermostat, the heat was off from 7 PM to 10 PM and nobody got an alert. With AI, I built a self-hosted monitor with Uptime Kuma and ntfy in one evening.</p>
+<h3><a class="cod-index-row__link" href="/en/2026/12/19/thermostat-off-3-hours-now-my-phone-warns-me/">The Heat Was Off for 3 Hours and Nobody Got an Alert. So I Built One with AI</a></h3>
+<p>Someone bumped our thermostat, the heat was off from 7 PM to 10 PM and nobody got an alert. So I asked AI to help me build one with Uptime Kuma and ntfy.</p>
 </div>
 <span class="cod-post-tags cod-post-tags--row"><a class="cod-tag-link" href="/en/tags/diy/">#diy</a><a class="cod-tag-link" href="/en/tags/artificial-intelligence/">#artificial-intelligence</a><a class="cod-tag-link" href="/en/tags/automation/">#automation</a></span>
 </article>

@@ -15,8 +15,8 @@ title: "Carlos on Dev"
 <div class="cod-featured__track">
 <article class="cod-featured-card" data-featured-item>
 <time datetime="2026-12-19">19/12/2026</time>
-<h3><a href="/pt-br/2026/12/19/termostato-desligado-3-horas-agora-o-celular-avisa/">Meu Termostato Ficou Desligado 3 Horas no Inverno de Michigan. Agora Meu Celular Me Avisa</a></h3>
-<p>Alguém esbarrou no termostato, o aquecimento ficou desligado das 19h às 22h e ninguém recebeu alerta. Com IA, montei um monitor self-hosted com Uptime Kuma e ntfy numa noite.</p>
+<h3><a href="/pt-br/2026/12/19/termostato-desligado-3-horas-agora-o-celular-avisa/">O Aquecimento Ficou Desligado 3 Horas e Ninguém Recebeu Alerta. Então Montei Um com IA</a></h3>
+<p>Alguém esbarrou no nosso termostato, o aquecimento ficou desligado das 19h às 22h e ninguém recebeu alerta. Então pedi ajuda pra IA e montei um com Uptime Kuma e ntfy.</p>
 <span class="cod-post-tags cod-post-tags--card"><a class="cod-tag-link" href="/pt-br/tags/faca-voce-mesmo/">#faca-voce-mesmo</a><a class="cod-tag-link" href="/pt-br/tags/inteligencia-artificial/">#inteligencia-artificial</a><a class="cod-tag-link" href="/pt-br/tags/automacao/">#automacao</a></span>
 </article>
 <article class="cod-featured-card" data-featured-item>
@@ -38,11 +38,11 @@ title: "Carlos on Dev"
 <span>1 artigo</span>
 </div>
 <div class="cod-index-month__posts">
-<article class="cod-index-row" title="Alguém esbarrou no termostato, o aquecimento ficou desligado das 19h às 22h e ninguém recebeu alerta. Com IA, montei um monitor self-hosted com Uptime Kuma e ntfy numa noite.">
+<article class="cod-index-row" title="Alguém esbarrou no nosso termostato, o aquecimento ficou desligado das 19h às 22h e ninguém recebeu alerta. Então pedi ajuda pra IA e montei um com Uptime Kuma e ntfy.">
 <time datetime="2026-12-19"><span class="cod-row-date">19/12</span><span class="cod-card-date">19/12/2026</span></time>
 <div class="cod-index-row__body">
-<h3><a class="cod-index-row__link" href="/pt-br/2026/12/19/termostato-desligado-3-horas-agora-o-celular-avisa/">Meu Termostato Ficou Desligado 3 Horas no Inverno de Michigan. Agora Meu Celular Me Avisa</a></h3>
-<p>Alguém esbarrou no termostato, o aquecimento ficou desligado das 19h às 22h e ninguém recebeu alerta. Com IA, montei um monitor self-hosted com Uptime Kuma e ntfy numa noite.</p>
+<h3><a class="cod-index-row__link" href="/pt-br/2026/12/19/termostato-desligado-3-horas-agora-o-celular-avisa/">O Aquecimento Ficou Desligado 3 Horas e Ninguém Recebeu Alerta. Então Montei Um com IA</a></h3>
+<p>Alguém esbarrou no nosso termostato, o aquecimento ficou desligado das 19h às 22h e ninguém recebeu alerta. Então pedi ajuda pra IA e montei um com Uptime Kuma e ntfy.</p>
 </div>
 <span class="cod-post-tags cod-post-tags--row"><a class="cod-tag-link" href="/pt-br/tags/faca-voce-mesmo/">#faca-voce-mesmo</a><a class="cod-tag-link" href="/pt-br/tags/inteligencia-artificial/">#inteligencia-artificial</a><a class="cod-tag-link" href="/pt-br/tags/automacao/">#automacao</a></span>
 </article>

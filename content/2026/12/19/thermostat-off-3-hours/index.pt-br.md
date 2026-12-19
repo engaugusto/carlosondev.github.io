@@ -1,8 +1,8 @@
 ---
-title: "Meu Termostato Ficou Desligado 3 Horas no Inverno de Michigan. Agora Meu Celular Me Avisa"
+title: "O Aquecimento Ficou Desligado 3 Horas e Ninguém Recebeu Alerta. Então Montei Um com IA"
 date: "2026-12-19T01:00:00-05:00"
 slug: termostato-desligado-3-horas-agora-o-celular-avisa
-description: "Alguém esbarrou no termostato, o aquecimento ficou desligado das 19h às 22h e ninguém recebeu alerta. Com IA, montei um monitor self-hosted com Uptime Kuma e ntfy numa noite."
+description: "Alguém esbarrou no nosso termostato, o aquecimento ficou desligado das 19h às 22h e ninguém recebeu alerta. Então pedi ajuda pra IA e montei um com Uptime Kuma e ntfy."
 tags:
 - faca-voce-mesmo
 - inteligencia-artificial
@@ -11,56 +11,48 @@ featured: true
 draft: false
 ---
 
-Ontem alguém esbarrou o ombro no termostato e ele desligou.
+Ontem alguém esbarrou o ombro no nosso termostato e ele desligou. Isso foi às 19h. A gente só percebeu às 22h.
 
-O aquecimento ficou desligado das 19h até as 22h. Lá fora fazia uns -3°C (27°F), com sensação térmica de -7°C (20°F). Uma noite normal de dezembro em Michigan. 🥶
+Lá fora fazia uns -3°C (27°F), com sensação de -7°C (20°F). Michigan em dezembro, né 🥶
 
-Três horas, e ninguém recebeu nenhuma notificação. Nem push, nem e-mail, nada.
+*(Temperatura externa: média da minha região entre 19h e 22h, segundo o [Open-Meteo](https://open-meteo.com).)*
 
-*Temperatura externa: média da minha região entre 19h e 22h, segundo o [Open-Meteo](https://open-meteo.com).*
-
-Então, na mesma noite, abri o terminal do meu servidor de casa, pedi ajuda para o Claude Code e montei meu próprio alerta.
+Três horas sem aquecimento e nenhuma notificação. Nem push, nem e-mail, nada.
 
 ## O ecobee não avisa?
 
-Essa foi a minha primeira pergunta. Pesquisei e não encontrei nenhum alerta nativo para quando o termostato perde energia ou cai do Wi-Fi. Outros donos dizem a mesma coisa nos fóruns. Em [um tópico](https://community.sharptools.io/t/ecobee-losing-power-how-to-alert-on-that/12603), um usuário conta que o suporte da ecobee disse que não existe jeito de alertar isso. No [fórum do beestat](https://community.beestat.io/t/wifi-connection/234), outro dono procurou um alerta de Wi-Fi desconectado e também não achou.
+Essa também foi a minha primeira pergunta. Pesquisei e não achei nenhum alerta nativo pra quando o termostato perde energia ou cai do Wi-Fi. [Neste tópico](https://community.sharptools.io/t/ecobee-losing-power-how-to-alert-on-that/12603) um usuário conta que o suporte da ecobee disse que não tem como, e no [fórum do beestat](https://community.beestat.io/t/wifi-connection/234) outro dono procurava a mesma coisa e não achou.
 
-Faz sentido quando você pensa. Se o termostato está desligado, ele não consegue avisar ninguém que está desligado. Alguém de fora precisa perceber.
+Pensando bem, faz sentido. Se o termostato está desligado, ele não consegue te mandar "ei, desliguei" 😂 Alguém de fora precisa ficar de olho.
 
-## A ideia
+## Então pedi pra IA
 
-Eu já tenho um servidor pequeno em casa com Docker, e um nginx como reverse proxy com HTTPS na frente dos serviços. O plano foi simples: colocar nesse servidor um monitor que verifica o termostato a cada minuto e, se ele parar de responder, me avisa.
+Era quase meia-noite. Abri o terminal do meu servidor de casa e pedi pro Claude Code me ajudar a montar meu próprio alerta, seguindo as mesmas regras que eu já uso pra tudo nesse servidor.
 
-O [Uptime Kuma](https://github.com/louislam/uptime-kuma) faz a verificação. O [ntfy](https://ntfy.sh) entrega o push no app do ntfy no meu iPhone, e o Gmail manda uma cópia por e-mail.
+O [Uptime Kuma](https://github.com/louislam/uptime-kuma) pinga o termostato a cada minuto. Se o ping falhar 3 vezes seguidas, ele manda o alerta (3 vezes pra um pacote perdido não me acordar às 2 da manhã). O [ntfy](https://ntfy.sh) entrega no meu iPhone e o Gmail manda uma cópia. Já que estava lá, coloquei mais dois serviços da minha rede que eu não quero perder de jeito nenhum.
 
-O termostato não tem nenhuma porta web aberta, então a verificação é um ping simples. Roda a cada 60 segundos e só alerta depois de 3 falhas seguidas, para um pacote perdido não me acordar às 2 da manhã. Já que estava lá, adicionei mais dois serviços da minha rede que eu não quero perder de jeito nenhum.
+Aliás, o termostato não tem nenhuma porta web aberta, então o ping era a única opção.
 
 ## Por que dois servidores ntfy
 
-Essa foi a parte que exigiu mais reflexão.
+Essa parte levou mais tempo pra pensar do que pra montar.
 
-Eu hospedo meu próprio servidor ntfy, então os alertas ficam em casa. Só que esse servidor só responde dentro da minha rede. Quando estou na rua, no 5G, o celular chega nele pela VPN (Cloudflare WARP). Se a VPN estiver desligada, o alerta detalhado não chega.
+Eu rodo meu próprio servidor ntfy em casa, então meus alertas ficam comigo. O problema é que esse servidor só responde dentro da minha rede. No 5G o celular chega lá pela VPN (Cloudflare WARP), e se a VPN estiver desligada, o alerta nunca chega.
 
-Então cada alerta sai por três caminhos:
-
-1. Meu servidor ntfy recebe o alerta completo, com o nome do dispositivo.
-2. O servidor público ntfy.sh recebe um aviso genérico: "Algo mudou. Conecte a VPN e veja o ntfy." Sem nome de dispositivo, sem IP, nada útil para um estranho.
-3. O Gmail recebe uma cópia.
-
-Onde eu estiver, o celular vibra. Ligo a VPN, abro o app e vejo os detalhes.
+Então cada alerta sai por três caminhos. Meu ntfy recebe a mensagem completa, com o nome do dispositivo. O ntfy.sh público recebe só um genérico "algo mudou, conecta a VPN e olha o ntfy", sem nome de dispositivo e sem IP. O Gmail recebe uma cópia. Onde eu estiver, o celular vibra, ligo a VPN e vejo o que aconteceu.
 
 Um detalhe sobre o iPhone: a Apple só deixa um app receber notificação pelo serviço de push dela, e o meu servidor não tem acesso a esse serviço. O ntfy.sh tem. Então, quando chega um alerta, meu servidor manda para o ntfy.sh só um sinal de "tem mensagem nova", sem o texto. O ntfy.sh repassa esse sinal pela Apple, o app acorda e baixa a mensagem direto do meu servidor. O texto do alerta nunca passa pelo ntfy.sh.
 
-## Segurança
+## A parte de segurança
 
-Estas são as regras que sigo no servidor de casa, e a IA seguiu porque elas já estavam nas minhas anotações:
+Eu ligo muito pra isso num servidor de casa. Essas regras já estavam nas minhas anotações, então a IA seguiu:
 
-- Os dois apps escutam só em `127.0.0.1`. A única entrada é pelo nginx, com HTTPS (Let's Encrypt).
+- Os dois apps escutam só em `127.0.0.1`. A única entrada é o nginx, com HTTPS (Let's Encrypt).
 - O ntfy é privado por padrão (`deny-all`). Ninguém lê nem publica sem login.
-- O Uptime Kuma tem um usuário próprio no ntfy, com um token que só pode publicar, e só em um tópico. Ele não lê nada.
+- O Uptime Kuma tem um usuário próprio no ntfy, com um token que só publica em um tópico. Ele não lê nada.
 - Senhas e token ficam num arquivo que só o root lê. Nem no compose, nem no git.
-- A mensagem pública não diz nada. Se você copiar isso, use um nome de tópico longo e aleatório no ntfy.sh, porque quem adivinhar o nome consegue ler.
-- Backup da configuração do nginx antes de mexer em qualquer coisa.
+- Se for copiar, use um nome de tópico longo e aleatório no ntfy.sh. Quem adivinhar o nome consegue ler.
+- Backup da configuração do nginx antes de mexer em qualquer coisa. Sempre.
 
 ## A configuração
 
@@ -104,7 +96,7 @@ docker exec ntfy ntfy access kuma alerts write-only
 docker exec ntfy ntfy token add --label uptime-kuma kuma    # paste this token into Uptime Kuma
 ```
 
-No nginx, o ntfy precisa de buffering desligado, porque o app mantém uma conexão longa aberta:
+No nginx, o ntfy precisa de buffering desligado porque o app mantém uma conexão longa aberta:
 
 ```nginx
 server {
@@ -123,7 +115,7 @@ server {
 }
 ```
 
-Para o aviso genérico usei a notificação Webhook do Uptime Kuma, e não a Ntfy, porque a Ntfy sempre inclui o nome do dispositivo. O webhook publica uma mensagem fixa:
+Pra mensagem genérica usei a notificação Webhook do Uptime Kuma. A de Ntfy sempre coloca o nome do dispositivo no texto, e eu não queria isso num servidor público:
 
 ```json
 {"topic":"<long-random-topic>","title":"Home alert","message":"Something changed. Connect the VPN and check ntfy.","priority":4}
@@ -131,20 +123,16 @@ Para o aviso genérico usei a notificação Webhook do Uptime Kuma, e não a Ntf
 
 ## Quanto tempo levou
 
-Minha primeira mensagem para a IA foi às 23h43. Às 23h54 os dois containers estavam rodando, com HTTPS, e testados. Por volta de 1h da manhã tudo funcionava no celular, incluindo um manual passo a passo e um bug resolvido. Tudo em menos de uma hora e meia.
+Minha primeira mensagem pra IA foi às 23h43. Às 23h54 os dois containers estavam rodando, com HTTPS, testados. Lá pela 1h da manhã tudo funcionava no celular, com um manual passo a passo e um bug resolvido. Menos de uma hora e meia.
 
-O que a IA fez bem: leu minhas anotações do servidor primeiro e seguiu o mesmo padrão dos outros serviços (mesmas pastas, mesmo estilo de nginx, mesmo certificado). Criou os usuários e o token, testou cada URL de dentro do container e escreveu o manual. E me mostrou o plano antes de mexer em qualquer coisa. Eu aprovei primeiro.
+Gostei que ela leu minhas anotações do servidor primeiro e fez tudo igual aos meus outros serviços: mesmas pastas, mesmo estilo de nginx, mesmo certificado. Testou cada URL de dentro do container e me mostrou o plano antes de mexer em qualquer coisa.
 
-O que ela errou: disse que minha assinatura no ntfy web estava pronta, e não estava. No ntfy, as assinaturas ficam em cada app ou navegador, então o servidor não consegue criar para você. Eu mesmo assinei. Depois, testando, recebi um `HTTP 400 topic invalid`. A IA repetiu a mesma requisição de dentro do container e mostrou que o servidor estava certo. O problema era algo a mais no campo do tópico. 😅
+Também errou, claro. Disse que minha assinatura no ntfy estava pronta, e não estava. As assinaturas ficam em cada app ou navegador, então o servidor não consegue criar pra você. Eu mesmo assinei. Depois, testando, recebi um `HTTP 400 topic invalid`. A IA mandou a mesma requisição de dentro do container, o servidor estava ok, e o problema era algo a mais que eu tinha colocado no campo do tópico. Culpa minha 😂
 
-## Limites
+## O que ele não pega
 
-Um ping descobre um termostato sem energia ou fora da rede. Ele não pega um termostato ligado mas colocado em "Off" no menu. Para isso precisa da API da ecobee.
+Um ping descobre um termostato sem energia ou fora da rede. Se alguém colocar em "Off" no menu e ele continuar ligado na energia, o ping não vê. Pra isso precisa da API da ecobee.
 
-E se o servidor inteiro cair, nada me avisa, porque o monitor mora nele. Um heartbeat externo é o próximo da lista.
+E se o meu servidor cair, nada me avisa, porque o monitor mora nele também. Um heartbeat externo é o próximo da lista.
 
-## O que eu tiro disso
-
-Problema pequeno, risco real, uma noite para resolver. A IA digitou e testou. Eu tomei as decisões: o que monitorar, o que expor e o que vai para um servidor público.
-
-Meu conselho é o mesmo de sempre: aprenda IA, e comece pelos problemas da sua própria casa. 🙃
+Meu conselho é o mesmo de sempre: aprenda IA, e comece pelos problemas da sua própria casa. Se tentar montar algo assim e travar, me chama. Tô aqui 🙃

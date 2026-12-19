@@ -15,8 +15,8 @@ title: "Carlos on Dev"
 <div class="cod-featured__track">
 <article class="cod-featured-card" data-featured-item>
 <time datetime="2026-12-19">19 dic 2026</time>
-<h3><a href="/es/2026/12/19/termostato-apagado-3-horas-ahora-el-movil-avisa/">Mi Termostato Estuvo Apagado 3 Horas en el Invierno de Michigan. Ahora Mi Móvil Me Avisa</a></h3>
-<p>Alguien golpeó el termostato, la calefacción estuvo apagada de 19:00 a 22:00 y nadie recibió una alerta. Con IA, monté un monitor self-hosted con Uptime Kuma y ntfy en una noche.</p>
+<h3><a href="/es/2026/12/19/termostato-apagado-3-horas-ahora-el-movil-avisa/">La Calefacción Estuvo Apagada 3 Horas y Nadie Recibió una Alerta. Así que Monté Una con IA</a></h3>
+<p>Alguien golpeó nuestro termostato, la calefacción estuvo apagada de 19:00 a 22:00 y nadie recibió una alerta. Así que le pedí ayuda a la IA y monté una con Uptime Kuma y ntfy.</p>
 <span class="cod-post-tags cod-post-tags--card"><a class="cod-tag-link" href="/es/tags/bricolaje/">#bricolaje</a><a class="cod-tag-link" href="/es/tags/inteligencia-artificial/">#inteligencia-artificial</a><a class="cod-tag-link" href="/es/tags/automatizacion/">#automatizacion</a></span>
 </article>
 <article class="cod-featured-card" data-featured-item>
@@ -38,11 +38,11 @@ title: "Carlos on Dev"
 <span>1 artículo</span>
 </div>
 <div class="cod-index-month__posts">
-<article class="cod-index-row" title="Alguien golpeó el termostato, la calefacción estuvo apagada de 19:00 a 22:00 y nadie recibió una alerta. Con IA, monté un monitor self-hosted con Uptime Kuma y ntfy en una noche.">
+<article class="cod-index-row" title="Alguien golpeó nuestro termostato, la calefacción estuvo apagada de 19:00 a 22:00 y nadie recibió una alerta. Así que le pedí ayuda a la IA y monté una con Uptime Kuma y ntfy.">
 <time datetime="2026-12-19"><span class="cod-row-date">19 dic</span><span class="cod-card-date">19 dic 2026</span></time>
 <div class="cod-index-row__body">
-<h3><a class="cod-index-row__link" href="/es/2026/12/19/termostato-apagado-3-horas-ahora-el-movil-avisa/">Mi Termostato Estuvo Apagado 3 Horas en el Invierno de Michigan. Ahora Mi Móvil Me Avisa</a></h3>
-<p>Alguien golpeó el termostato, la calefacción estuvo apagada de 19:00 a 22:00 y nadie recibió una alerta. Con IA, monté un monitor self-hosted con Uptime Kuma y ntfy en una noche.</p>
+<h3><a class="cod-index-row__link" href="/es/2026/12/19/termostato-apagado-3-horas-ahora-el-movil-avisa/">La Calefacción Estuvo Apagada 3 Horas y Nadie Recibió una Alerta. Así que Monté Una con IA</a></h3>
+<p>Alguien golpeó nuestro termostato, la calefacción estuvo apagada de 19:00 a 22:00 y nadie recibió una alerta. Así que le pedí ayuda a la IA y monté una con Uptime Kuma y ntfy.</p>
 </div>
 <span class="cod-post-tags cod-post-tags--row"><a class="cod-tag-link" href="/es/tags/bricolaje/">#bricolaje</a><a class="cod-tag-link" href="/es/tags/inteligencia-artificial/">#inteligencia-artificial</a><a class="cod-tag-link" href="/es/tags/automatizacion/">#automatizacion</a></span>
 </article>
