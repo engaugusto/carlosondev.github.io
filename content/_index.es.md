@@ -7,12 +7,18 @@ title: "Carlos on Dev"
 <div class="cod-featured__header">
 <h2>Destacados</h2>
 <div class="cod-featured__controls">
-<span class="cod-featured__counter" aria-live="polite" data-of="de">1–1 de 1</span>
+<span class="cod-featured__counter" aria-live="polite" data-of="de">1–2 de 2</span>
 <button type="button" data-featured-prev aria-label="Destacados anteriores">&#8249;</button>
 <button type="button" data-featured-next aria-label="Siguientes destacados">&#8250;</button>
 </div>
 </div>
 <div class="cod-featured__track">
+<article class="cod-featured-card" data-featured-item>
+<time datetime="2026-12-19">19 dic 2026</time>
+<h3><a href="/es/2026/12/19/termostato-apagado-3-horas-ahora-el-movil-avisa/">Mi Termostato Estuvo Apagado 3 Horas en el Invierno de Michigan. Ahora Mi Móvil Me Avisa</a></h3>
+<p>Alguien golpeó el termostato, la calefacción estuvo apagada de 19:00 a 22:00 y nadie recibió una alerta. Con IA, monté un monitor self-hosted con Uptime Kuma y ntfy en una noche.</p>
+<span class="cod-post-tags cod-post-tags--card"><a class="cod-tag-link" href="/es/tags/bricolaje/">#bricolaje</a><a class="cod-tag-link" href="/es/tags/inteligencia-artificial/">#inteligencia-artificial</a><a class="cod-tag-link" href="/es/tags/automatizacion/">#automatizacion</a></span>
+</article>
 <article class="cod-featured-card" data-featured-item>
 <time datetime="2026-10-30">30 oct 2026</time>
 <h3><a href="/es/2026/10/30/mi-nueva-web-como-la-hice/">Mi nueva web: cómo la hice</a></h3>
@@ -26,6 +32,22 @@ title: "Carlos on Dev"
 {{< index-view-toggle list="Lista" grid="Cuadrícula" label="Vista de entradas" >}}
 </div>
 <div id="cod-index-list" class="cod-index-list">
+<section class="cod-index-month" aria-labelledby="cod-month-2026-12">
+<div class="cod-index-month__header">
+<h2 id="cod-month-2026-12">diciembre 2026</h2>
+<span>1 artículo</span>
+</div>
+<div class="cod-index-month__posts">
+<article class="cod-index-row" title="Alguien golpeó el termostato, la calefacción estuvo apagada de 19:00 a 22:00 y nadie recibió una alerta. Con IA, monté un monitor self-hosted con Uptime Kuma y ntfy en una noche.">
+<time datetime="2026-12-19"><span class="cod-row-date">19 dic</span><span class="cod-card-date">19 dic 2026</span></time>
+<div class="cod-index-row__body">
+<h3><a class="cod-index-row__link" href="/es/2026/12/19/termostato-apagado-3-horas-ahora-el-movil-avisa/">Mi Termostato Estuvo Apagado 3 Horas en el Invierno de Michigan. Ahora Mi Móvil Me Avisa</a></h3>
+<p>Alguien golpeó el termostato, la calefacción estuvo apagada de 19:00 a 22:00 y nadie recibió una alerta. Con IA, monté un monitor self-hosted con Uptime Kuma y ntfy en una noche.</p>
+</div>
+<span class="cod-post-tags cod-post-tags--row"><a class="cod-tag-link" href="/es/tags/bricolaje/">#bricolaje</a><a class="cod-tag-link" href="/es/tags/inteligencia-artificial/">#inteligencia-artificial</a><a class="cod-tag-link" href="/es/tags/automatizacion/">#automatizacion</a></span>
+</article>
+</div>
+</section>
 <section class="cod-index-month" aria-labelledby="cod-month-2026-10">
 <div class="cod-index-month__header">
 <h2 id="cod-month-2026-10">octubre 2026</h2>
