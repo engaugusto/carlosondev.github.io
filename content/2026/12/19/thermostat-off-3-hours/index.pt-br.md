@@ -13,9 +13,11 @@ draft: false
 
 Ontem alguém esbarrou o ombro no termostato e ele desligou.
 
-Em Michigan. Em dezembro. 🥶
+O aquecimento ficou desligado das 19h até as 22h. Lá fora fazia uns -3°C (27°F), com sensação térmica de -7°C (20°F). Uma noite normal de dezembro em Michigan. 🥶
 
-O aquecimento ficou desligado das 19h até as 22h. Três horas, e ninguém recebeu nenhuma notificação. Nem push, nem e-mail, nada.
+Três horas, e ninguém recebeu nenhuma notificação. Nem push, nem e-mail, nada.
+
+*Temperatura externa: média da minha região entre 19h e 22h, segundo o [Open-Meteo](https://open-meteo.com).*
 
 Então, na mesma noite, abri o terminal do meu servidor de casa, pedi ajuda para o Claude Code e montei meu próprio alerta.
 
@@ -47,7 +49,7 @@ Então cada alerta sai por três caminhos:
 
 Onde eu estiver, o celular vibra. Ligo a VPN, abro o app e vejo os detalhes.
 
-Um detalhe sobre iPhone: para o push chegar na hora, meu servidor usa o ntfy.sh só para acordar o app. A mensagem em si fica no meu servidor.
+Um detalhe sobre o iPhone: a Apple só deixa um app receber notificação pelo serviço de push dela, e o meu servidor não tem acesso a esse serviço. O ntfy.sh tem. Então, quando chega um alerta, meu servidor manda para o ntfy.sh só um sinal de "tem mensagem nova", sem o texto. O ntfy.sh repassa esse sinal pela Apple, o app acorda e baixa a mensagem direto do meu servidor. O texto do alerta nunca passa pelo ntfy.sh.
 
 ## Segurança
 

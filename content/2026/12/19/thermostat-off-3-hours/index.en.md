@@ -13,9 +13,11 @@ draft: false
 
 Yesterday someone bumped the thermostat with a shoulder, and it turned off.
 
-In Michigan. In December. 🥶
+The heat was off from 7 PM until 10 PM. Outside it was around 27°F (-3°C), and it felt like 20°F (-7°C). Just a normal December night in Michigan. 🥶
 
-The heat was off from 7 PM until 10 PM. Three hours, and nobody got a single notification. No push, no email, nothing.
+Three hours, and nobody got a single notification. No push, no email, nothing.
+
+*Outside temperature: average for my area between 7 and 10 PM, from [Open-Meteo](https://open-meteo.com).*
 
 So that same night I opened the terminal on my home server, asked Claude Code to help me, and built my own alert.
 
@@ -47,7 +49,7 @@ So every alert goes out three ways:
 
 Wherever I am, my phone buzzes. I turn on the VPN, open the app and see the details.
 
-One detail about iPhones: for instant push, my server uses ntfy.sh only to wake the app up. The message itself stays on my server.
+One detail about the iPhone: Apple only lets an app receive notifications through Apple's own push service, and my server has no access to it. ntfy.sh does. So when an alert comes in, my server sends ntfy.sh just a "there's a new message" signal, without the text. ntfy.sh passes that signal through Apple, the app wakes up and downloads the message straight from my server. The alert text never goes through ntfy.sh.
 
 ## Keeping it safe
 

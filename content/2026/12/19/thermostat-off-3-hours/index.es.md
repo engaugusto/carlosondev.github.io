@@ -13,9 +13,11 @@ draft: false
 
 Ayer alguien le dio un golpe con el hombro al termostato y se apagó.
 
-En Michigan. En diciembre. 🥶
+La calefacción estuvo apagada desde las 19:00 hasta las 22:00. Fuera hacía unos -3°C (27°F), con una sensación térmica de -7°C (20°F). Una noche normal de diciembre en Michigan. 🥶
 
-La calefacción estuvo apagada desde las 19:00 hasta las 22:00. Tres horas, y nadie recibió ni una notificación. Ni push, ni correo, nada.
+Tres horas, y nadie recibió ni una notificación. Ni push, ni correo, nada.
+
+*Temperatura exterior: media de mi zona entre las 19:00 y las 22:00, según [Open-Meteo](https://open-meteo.com).*
 
 Así que esa misma noche abrí el terminal de mi servidor de casa, le pedí ayuda a Claude Code y monté mi propia alerta.
 
@@ -47,7 +49,7 @@ Así que cada alerta sale por tres caminos:
 
 Esté donde esté, el móvil vibra. Enciendo la VPN, abro la app y veo los detalles.
 
-Un detalle sobre el iPhone: para que el push llegue al instante, mi servidor usa ntfy.sh solo para despertar la app. El mensaje en sí se queda en mi servidor.
+Un detalle sobre el iPhone: Apple solo deja que una app reciba notificaciones a través de su propio servicio de push, y mi servidor no tiene acceso a él. ntfy.sh sí. Así que, cuando llega una alerta, mi servidor le manda a ntfy.sh solo una señal de "hay un mensaje nuevo", sin el texto. ntfy.sh pasa esa señal por Apple, la app se despierta y descarga el mensaje directamente de mi servidor. El texto de la alerta nunca pasa por ntfy.sh.
 
 ## Seguridad
 
