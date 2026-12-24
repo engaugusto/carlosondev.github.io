@@ -1,0 +1,10 @@
+{{- /* Small centered photo from the page bundle, resized by Hugo.
+  Usage: {{< photo src="juju.jpeg" alt="..." width="360" >}} */ -}}
+{{- $src := .Get "src" -}}
+{{- $width := .Get "width" | default "360" | int -}}
+{{- $img := .Page.Resources.GetMatch $src -}}
+{{- if not $img -}}{{- errorf "photo: %q not found in %s" $src .Page.File.Path -}}{{- end -}}
+{{- $small := $img.Resize (printf "%dx q80" (mul $width 2)) -}}
+<figure style="max-width:{{ $width }}px;margin:1.5rem auto;">
+  <img src="{{ $small.RelPermalink }}" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="{{ .Get "alt" }}" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+</figure>

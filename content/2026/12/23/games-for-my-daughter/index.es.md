@@ -19,7 +19,7 @@ Así que busqué juegos para ella. Casi todos piden el teclado (los de WASD), un
 
 Así que decidí hacerle juegos fáciles. Juegos que arreglan todo eso y se lo ponen sencillo. Sin puntos, sin reloj. Solo algo para que disfrute jugando conmigo.
 
-![Mi hija, de espaldas, pintando el juego de la Sirenita en nuestra tablet](juju.jpeg)
+{{< photo src="juju.jpeg" alt="Mi hija, de espaldas, pintando el juego de la Sirenita en nuestra tablet" width="360" >}}
 
 Además, ha sido la mejor tester que he tenido nunca.
 

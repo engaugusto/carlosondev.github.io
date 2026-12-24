@@ -19,7 +19,7 @@ Então fui procurar jogos pra ela. Quase todos pedem o teclado (aquele do WASD),
 
 Então decidi fazer jogos amigáveis pra ela. Jogos que resolvem tudo isso e deixam fácil. Sem pontos, sem relógio. Só alguma coisa pra ela curtir, jogando comigo.
 
-![Minha filha, de costas, pintando o jogo da Pequena Sereia no nosso tablet](juju.jpeg)
+{{< photo src="juju.jpeg" alt="Minha filha, de costas, pintando o jogo da Pequena Sereia no nosso tablet" width="360" >}}
 
 E ela foi a melhor tester que eu já tive.
 

@@ -19,7 +19,7 @@ So I went looking for games for her. Most of them need the keyboard (the WASD ki
 
 So I decided to make friendly games for her. Games that fix all of that and make it easy. No score, no clock. Just something for her to enjoy, playing with me.
 
-![My daughter, seen from behind, painting the Little Mermaid game on our tablet](juju.jpeg)
+{{< photo src="juju.jpeg" alt="My daughter, seen from behind, painting the Little Mermaid game on our tablet" width="360" >}}
 
 She was also the best tester I ever had.
 
