@@ -35,9 +35,17 @@ title: "Carlos on Dev"
 <section class="cod-index-month" aria-labelledby="cod-month-2026-12">
 <div class="cod-index-month__header">
 <h2 id="cod-month-2026-12">December 2026</h2>
-<span>1 article</span>
+<span>2 articles</span>
 </div>
 <div class="cod-index-month__posts">
+<article class="cod-index-row" title="My daughter wanted to play, but most games need a keyboard or a click, so this December I made friendly games for her with AI. Eighteen days later she has 31, and her favorites are brushing teeth and baking a cake.">
+<time datetime="2026-12-23"><span class="cod-row-date">Dec 23</span><span class="cod-card-date">Dec 23, 2026</span></time>
+<div class="cod-index-row__body">
+<h3><a class="cod-index-row__link" href="/en/2026/12/23/my-daughter-couldnt-click-so-i-made-her-games-with-ai/">My Daughter Couldn&#x27;t Click Yet. So I Made Her 31 Games with AI</a></h3>
+<p>My daughter wanted to play, but most games need a keyboard or a click, so this December I made friendly games for her with AI. Eighteen days later she has 31, and her favorites are brushing teeth and baking a cake.</p>
+</div>
+<span class="cod-post-tags cod-post-tags--row"><a class="cod-tag-link" href="/en/tags/gaming/">#gaming</a><a class="cod-tag-link" href="/en/tags/artificial-intelligence/">#artificial-intelligence</a><a class="cod-tag-link" href="/en/tags/personal/">#personal</a></span>
+</article>
 <article class="cod-index-row" title="Someone bumped our thermostat, the heat was off from 7 PM to 10 PM and nobody got an alert. So I asked AI to help me build one with Uptime Kuma and ntfy.">
 <time datetime="2026-12-19"><span class="cod-row-date">Dec 19</span><span class="cod-card-date">Dec 19, 2026</span></time>
 <div class="cod-index-row__body">

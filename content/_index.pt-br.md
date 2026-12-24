@@ -35,9 +35,17 @@ title: "Carlos on Dev"
 <section class="cod-index-month" aria-labelledby="cod-month-2026-12">
 <div class="cod-index-month__header">
 <h2 id="cod-month-2026-12">dezembro 2026</h2>
-<span>1 artigo</span>
+<span>2 artigos</span>
 </div>
 <div class="cod-index-month__posts">
+<article class="cod-index-row" title="Minha filha queria jogar, mas quase todo jogo pede teclado ou clique, então neste dezembro fiz jogos fáceis pra ela com IA. Dezoito dias depois ela tem 31, e os favoritos são escovar os dentes e fazer um bolo.">
+<time datetime="2026-12-23"><span class="cod-row-date">23/12</span><span class="cod-card-date">23/12/2026</span></time>
+<div class="cod-index-row__body">
+<h3><a class="cod-index-row__link" href="/pt-br/2026/12/23/minha-filha-nao-sabia-clicar-entao-fiz-jogos-pra-ela-com-ia/">Minha Filha Ainda Não Sabia Clicar. Então Fiz 31 Jogos pra Ela com IA</a></h3>
+<p>Minha filha queria jogar, mas quase todo jogo pede teclado ou clique, então neste dezembro fiz jogos fáceis pra ela com IA. Dezoito dias depois ela tem 31, e os favoritos são escovar os dentes e fazer um bolo.</p>
+</div>
+<span class="cod-post-tags cod-post-tags--row"><a class="cod-tag-link" href="/pt-br/tags/games/">#games</a><a class="cod-tag-link" href="/pt-br/tags/inteligencia-artificial/">#inteligencia-artificial</a><a class="cod-tag-link" href="/pt-br/tags/pessoal/">#pessoal</a></span>
+</article>
 <article class="cod-index-row" title="Alguém esbarrou no nosso termostato, o aquecimento ficou desligado das 19h às 22h e ninguém recebeu alerta. Então pedi ajuda pra IA e montei um com Uptime Kuma e ntfy.">
 <time datetime="2026-12-19"><span class="cod-row-date">19/12</span><span class="cod-card-date">19/12/2026</span></time>
 <div class="cod-index-row__body">
