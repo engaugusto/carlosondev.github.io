@@ -7,7 +7,9 @@ tags:
 - videojuegos
 - inteligencia-artificial
 - personal
-featured: false
+featured: true
+images:
+- juju.jpeg
 draft: false
 ---
 
@@ -16,6 +18,8 @@ Mi hija tiene menos de 3 años y quería jugar en el ordenador.
 Así que busqué juegos para ella. Casi todos piden el teclado (los de WASD), un clic o hacer clic y arrastrar. Cosas que ella todavía no sabe hacer. Hasta el botón derecho era un problema: lo pulsa una vez, se abre el menú del navegador y adiós juego 😂
 
 Así que decidí hacerle juegos fáciles. Juegos que arreglan todo eso y se lo ponen sencillo. Sin puntos, sin reloj. Solo algo para que disfrute jugando conmigo.
+
+![Mi hija, de espaldas, pintando el juego de la Sirenita en nuestra tablet](juju.jpeg)
 
 Además, ha sido la mejor tester que he tenido nunca.
 

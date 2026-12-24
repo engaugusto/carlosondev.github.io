@@ -7,7 +7,9 @@ tags:
 - games
 - inteligencia-artificial
 - pessoal
-featured: false
+featured: true
+images:
+- juju.jpeg
 draft: false
 ---
 
@@ -16,6 +18,8 @@ Minha filha tem menos de 3 anos e queria jogar no computador.
 Então fui procurar jogos pra ela. Quase todos pedem o teclado (aquele do WASD), um clique ou clicar e arrastar. Coisas que ela ainda não consegue fazer. Até o botão direito era um problema: um clique, abre o menu do navegador e lá se vai o jogo 😂
 
 Então decidi fazer jogos amigáveis pra ela. Jogos que resolvem tudo isso e deixam fácil. Sem pontos, sem relógio. Só alguma coisa pra ela curtir, jogando comigo.
+
+![Minha filha, de costas, pintando o jogo da Pequena Sereia no nosso tablet](juju.jpeg)
 
 E ela foi a melhor tester que eu já tive.
 

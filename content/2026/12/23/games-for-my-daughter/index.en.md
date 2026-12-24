@@ -7,7 +7,9 @@ tags:
 - gaming
 - artificial-intelligence
 - personal
-featured: false
+featured: true
+images:
+- juju.jpeg
 draft: false
 ---
 
@@ -16,6 +18,8 @@ My daughter is under 3, and she wanted to play on the computer.
 So I went looking for games for her. Most of them need the keyboard (the WASD kind), a click, or click and drag. Things she can't do yet. Even the right button was a problem: one press, the browser menu opens, and there goes the game 😂
 
 So I decided to make friendly games for her. Games that fix all of that and make it easy. No score, no clock. Just something for her to enjoy, playing with me.
+
+![My daughter, seen from behind, painting the Little Mermaid game on our tablet](juju.jpeg)
 
 She was also the best tester I ever had.
 

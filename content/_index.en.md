@@ -7,12 +7,18 @@ title: "Carlos on Dev"
 <div class="cod-featured__header">
 <h2>Featured</h2>
 <div class="cod-featured__controls">
-<span class="cod-featured__counter" aria-live="polite" data-of="of">1–2 of 2</span>
+<span class="cod-featured__counter" aria-live="polite" data-of="of">1–3 of 3</span>
 <button type="button" data-featured-prev aria-label="Previous featured posts">&#8249;</button>
 <button type="button" data-featured-next aria-label="Next featured posts">&#8250;</button>
 </div>
 </div>
 <div class="cod-featured__track">
+<article class="cod-featured-card" data-featured-item>
+<time datetime="2026-12-23">Dec 23, 2026</time>
+<h3><a href="/en/2026/12/23/my-daughter-couldnt-click-so-i-made-her-games-with-ai/">My Daughter Couldn&#x27;t Click Yet. So I Made Her 31 Games with AI</a></h3>
+<p>My daughter wanted to play, but most games need a keyboard or a click, so this December I made friendly games for her with AI. Eighteen days later she has 31, and her favorites are brushing teeth and baking a cake.</p>
+<span class="cod-post-tags cod-post-tags--card"><a class="cod-tag-link" href="/en/tags/gaming/">#gaming</a><a class="cod-tag-link" href="/en/tags/artificial-intelligence/">#artificial-intelligence</a><a class="cod-tag-link" href="/en/tags/personal/">#personal</a></span>
+</article>
 <article class="cod-featured-card" data-featured-item>
 <time datetime="2026-12-19">Dec 19, 2026</time>
 <h3><a href="/en/2026/12/19/thermostat-off-3-hours-now-my-phone-warns-me/">The Heat Was Off for 3 Hours and Nobody Got an Alert. So I Built One with AI</a></h3>

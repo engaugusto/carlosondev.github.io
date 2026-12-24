@@ -7,12 +7,18 @@ title: "Carlos on Dev"
 <div class="cod-featured__header">
 <h2>Destacados</h2>
 <div class="cod-featured__controls">
-<span class="cod-featured__counter" aria-live="polite" data-of="de">1–2 de 2</span>
+<span class="cod-featured__counter" aria-live="polite" data-of="de">1–3 de 3</span>
 <button type="button" data-featured-prev aria-label="Destacados anteriores">&#8249;</button>
 <button type="button" data-featured-next aria-label="Siguientes destacados">&#8250;</button>
 </div>
 </div>
 <div class="cod-featured__track">
+<article class="cod-featured-card" data-featured-item>
+<time datetime="2026-12-23">23 dic 2026</time>
+<h3><a href="/es/2026/12/23/mi-hija-no-sabia-hacer-clic-asi-que-le-hice-juegos-con-ia/">Mi Hija Todavía No Sabía Hacer Clic. Así que Le Hice 31 Juegos con IA</a></h3>
+<p>Mi hija quería jugar, pero casi todos los juegos piden teclado o clic, así que este diciembre le hice juegos fáciles con IA. Dieciocho días después tiene 31, y sus favoritos son lavarse los dientes y hacer una tarta.</p>
+<span class="cod-post-tags cod-post-tags--card"><a class="cod-tag-link" href="/es/tags/videojuegos/">#videojuegos</a><a class="cod-tag-link" href="/es/tags/inteligencia-artificial/">#inteligencia-artificial</a><a class="cod-tag-link" href="/es/tags/personal/">#personal</a></span>
+</article>
 <article class="cod-featured-card" data-featured-item>
 <time datetime="2026-12-19">19 dic 2026</time>
 <h3><a href="/es/2026/12/19/termostato-apagado-3-horas-ahora-el-movil-avisa/">La Calefacción Estuvo Apagada 3 Horas y Nadie Recibió una Alerta. Así que Monté Una con IA</a></h3>
