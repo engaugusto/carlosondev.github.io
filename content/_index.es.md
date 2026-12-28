@@ -41,9 +41,17 @@ title: "Carlos on Dev"
 <section class="cod-index-month" aria-labelledby="cod-month-2026-12">
 <div class="cod-index-month__header">
 <h2 id="cod-month-2026-12">diciembre 2026</h2>
-<span>2 artículos</span>
+<span>3 artículos</span>
 </div>
 <div class="cod-index-month__posts">
+<article class="cod-index-row" title="En la fiesta de Navidad de un amigo queríamos jugar al ajedrez a 1 minuto y nadie tenía reloj de ajedrez, así que le pedí uno a la IA en dos frases y cinco minutos después estábamos jugando. Me hizo pensar que estamos entrando en la era de las apps instantáneas.">
+<time datetime="2026-12-28"><span class="cod-row-date">28 dic</span><span class="cod-card-date">28 dic 2026</span></time>
+<div class="cod-index-row__body">
+<h3><a class="cod-index-row__link" href="/es/2026/12/28/necesitabamos-un-reloj-de-ajedrez-asi-que-hice-uno-con-ia/">Necesitábamos un Reloj de Ajedrez en una Fiesta de Navidad. Así que Hice Uno con IA</a></h3>
+<p>En la fiesta de Navidad de un amigo queríamos jugar al ajedrez a 1 minuto y nadie tenía reloj de ajedrez, así que le pedí uno a la IA en dos frases y cinco minutos después estábamos jugando. Me hizo pensar que estamos entrando en la era de las apps instantáneas.</p>
+</div>
+<span class="cod-post-tags cod-post-tags--row"><a class="cod-tag-link" href="/es/tags/inteligencia-artificial/">#inteligencia-artificial</a><a class="cod-tag-link" href="/es/tags/bricolaje/">#bricolaje</a><a class="cod-tag-link" href="/es/tags/personal/">#personal</a></span>
+</article>
 <article class="cod-index-row" title="Mi hija quería jugar, pero casi todos los juegos piden teclado o clic, así que este diciembre le hice juegos fáciles con IA. Dieciocho días después tiene 31, y sus favoritos son lavarse los dientes y hacer una tarta.">
 <time datetime="2026-12-23"><span class="cod-row-date">23 dic</span><span class="cod-card-date">23 dic 2026</span></time>
 <div class="cod-index-row__body">

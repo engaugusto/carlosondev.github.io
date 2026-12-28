@@ -41,9 +41,17 @@ title: "Carlos on Dev"
 <section class="cod-index-month" aria-labelledby="cod-month-2026-12">
 <div class="cod-index-month__header">
 <h2 id="cod-month-2026-12">dezembro 2026</h2>
-<span>2 artigos</span>
+<span>3 artigos</span>
 </div>
 <div class="cod-index-month__posts">
+<article class="cod-index-row" title="Na festa de Natal de um amigo a gente queria jogar xadrez de 1 minuto e ninguém tinha relógio de xadrez, então pedi um pra IA em duas frases e cinco minutos depois a gente estava jogando. Isso me fez pensar que estamos entrando na era dos apps instantâneos.">
+<time datetime="2026-12-28"><span class="cod-row-date">28/12</span><span class="cod-card-date">28/12/2026</span></time>
+<div class="cod-index-row__body">
+<h3><a class="cod-index-row__link" href="/pt-br/2026/12/28/precisavamos-de-um-relogio-de-xadrez-entao-fiz-um-com-ia/">Precisávamos de um Relógio de Xadrez numa Festa de Natal. Então Fiz Um com IA</a></h3>
+<p>Na festa de Natal de um amigo a gente queria jogar xadrez de 1 minuto e ninguém tinha relógio de xadrez, então pedi um pra IA em duas frases e cinco minutos depois a gente estava jogando. Isso me fez pensar que estamos entrando na era dos apps instantâneos.</p>
+</div>
+<span class="cod-post-tags cod-post-tags--row"><a class="cod-tag-link" href="/pt-br/tags/inteligencia-artificial/">#inteligencia-artificial</a><a class="cod-tag-link" href="/pt-br/tags/faca-voce-mesmo/">#faca-voce-mesmo</a><a class="cod-tag-link" href="/pt-br/tags/pessoal/">#pessoal</a></span>
+</article>
 <article class="cod-index-row" title="Minha filha queria jogar, mas quase todo jogo pede teclado ou clique, então neste dezembro fiz jogos fáceis pra ela com IA. Dezoito dias depois ela tem 31, e os favoritos são escovar os dentes e fazer um bolo.">
 <time datetime="2026-12-23"><span class="cod-row-date">23/12</span><span class="cod-card-date">23/12/2026</span></time>
 <div class="cod-index-row__body">

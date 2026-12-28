@@ -41,9 +41,17 @@ title: "Carlos on Dev"
 <section class="cod-index-month" aria-labelledby="cod-month-2026-12">
 <div class="cod-index-month__header">
 <h2 id="cod-month-2026-12">December 2026</h2>
-<span>2 articles</span>
+<span>3 articles</span>
 </div>
 <div class="cod-index-month__posts">
+<article class="cod-index-row" title="At a friend&#x27;s Christmas party we wanted to play 1-minute chess and nobody had a chess clock, so I asked AI for one in two sentences and five minutes later we were playing. It made me think we are entering the age of instant apps.">
+<time datetime="2026-12-28"><span class="cod-row-date">Dec 28</span><span class="cod-card-date">Dec 28, 2026</span></time>
+<div class="cod-index-row__body">
+<h3><a class="cod-index-row__link" href="/en/2026/12/28/we-needed-a-chess-clock-so-i-made-one-with-ai/">We Needed a Chess Clock at a Christmas Party. So I Made One with AI</a></h3>
+<p>At a friend&#x27;s Christmas party we wanted to play 1-minute chess and nobody had a chess clock, so I asked AI for one in two sentences and five minutes later we were playing. It made me think we are entering the age of instant apps.</p>
+</div>
+<span class="cod-post-tags cod-post-tags--row"><a class="cod-tag-link" href="/en/tags/artificial-intelligence/">#artificial-intelligence</a><a class="cod-tag-link" href="/en/tags/diy/">#diy</a><a class="cod-tag-link" href="/en/tags/personal/">#personal</a></span>
+</article>
 <article class="cod-index-row" title="My daughter wanted to play, but most games need a keyboard or a click, so this December I made friendly games for her with AI. Eighteen days later she has 31, and her favorites are brushing teeth and baking a cake.">
 <time datetime="2026-12-23"><span class="cod-row-date">Dec 23</span><span class="cod-card-date">Dec 23, 2026</span></time>
 <div class="cod-index-row__body">
