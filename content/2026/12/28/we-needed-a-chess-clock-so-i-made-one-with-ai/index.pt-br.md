@@ -62,4 +62,4 @@ Meu relógio de xadrez não é um produto. Sem página na loja, sem atualizaçã
 
 A gente não usou de novo. E da próxima vez que precisar de um? Provavelmente vai ser feito de novo, em minutos. Essa é a era dos apps instantâneos.
 
-Meu conselho é o mesmo de sempre: aprenda IA, encontre bons parceiros e vai fundo. Da próxima vez que precisar de um app pequeno, tente pedir antes de baixar um. Se tentar e travar, me chama. Tô aqui 🙃
+Meu conselho é o mesmo de sempre: aprenda IA, encontre bons parceiros e vai com tudo. Da próxima vez que precisar de um app pequeno, tente pedir antes de baixar um. Se tentar e travar, me chama. Tô aqui 🙃
